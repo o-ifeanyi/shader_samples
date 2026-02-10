@@ -1,0 +1,47 @@
+name: shader_samples
+description: 'A new Flutter project.'
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_shaders: ^0.1.3
+  vector_graphics: ^1.1.18
+  vector_graphics_compiler: ^1.1.16
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+    - path: assets/images/ready_or_not_liquid.svg
+      transformers:
+        - package: vector_graphics_compiler
+
+  shaders:
+    - assets/shaders/airdrop.frag
+    - assets/shaders/cloud.frag
+    - assets/shaders/crumble.frag
+    - assets/shaders/electron.frag
+    - assets/shaders/fire.frag
+    - assets/shaders/fireworks.frag
+    - assets/shaders/fracture.frag
+    - assets/shaders/freeze.frag
+    - assets/shaders/glitch.frag
+    - assets/shaders/glitch_transform.frag
+    - assets/shaders/light.frag
+    - assets/shaders/liquid_glass.frag
+    - assets/shaders/liquid_metal.frag
+    - assets/shaders/orb.frag
+    - assets/shaders/rain.frag
+    - assets/shaders/ripple.frag
+    - assets/shaders/sparks.frag
